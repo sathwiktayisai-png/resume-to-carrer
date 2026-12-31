@@ -1,0 +1,60 @@
+/* Skill analysis */
+.skills-summary { min-height: 90px; box-sizing: border-box; padding: 15px; display: flex; align-items: center; gap: 12px; background: linear-gradient(100deg, var(--surface), var(--accent-soft)); }
+.skills-summary-icon { width: 37px; height: 37px; flex-shrink: 0; display: grid; place-items: center; border-radius: 10px; color: #7057ed; background: var(--surface); }
+.skills-summary > div:nth-child(2) { flex: 1; }
+.skills-summary h2 { margin: 4px 0; color: var(--text-strong); font-size: 15px; font-weight: 640; }
+.skills-summary p { color: var(--muted); font-size: 9px; }
+.skills-summary-number { display: grid; justify-items: end; color: var(--accent-strong); font-size: 25px; font-weight: 660; }
+.skills-summary-number span { color: var(--muted); font-size: 8px; font-weight: 480; }
+.skills-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.skills-actions { display: flex; align-items: center; gap: 7px; }
+.skills-actions .button { min-height: 34px; font-size: 9px; }
+.skills-search { min-width: 155px; height: 34px; }
+.add-skill-form { padding: 11px; display: flex; align-items: center; gap: 8px; }
+.add-skill-form input { flex: 1; }
+.add-skill-form .button { min-height: 33px; font-size: 9px; }
+.skills-discovery-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.skill-discovery-card { padding: 13px; }
+.discovery-card-top { display: flex; align-items: center; justify-content: space-between; }
+.skill-discovery-icon { width: 28px; height: 28px; display: grid; place-items: center; border-radius: 8px; color: var(--skill-color); background: color-mix(in srgb, var(--skill-color) 12%, white); }
+.skill-discovery-card h3 { margin: 11px 0 5px; color: var(--text-strong); font-size: 11px; font-weight: 620; }
+.skill-discovery-card > p { min-height: 43px; color: var(--muted); font-size: 8.5px; line-height: 1.7; }
+.discovery-card-bottom { margin-top: 10px; padding-top: 9px; display: flex; align-items: center; justify-content: space-between; gap: 6px; border-top: 1px solid var(--border); }
+.match-strength { display: flex; align-items: center; gap: 5px; color: var(--muted); font-size: 8px; white-space: nowrap; }
+.match-strength > i { height: 5px; width: 5px; border-radius: 50%; }
+.remove-skill, .add-skill-link { display: flex; align-items: center; gap: 3px; padding: 0; border: 0; color: #2c906b; background: transparent; font: inherit; font-size: 8px; cursor: pointer; white-space: nowrap; }
+.add-skill-link { color: var(--accent-strong); }
+
+/* Career roadmap */
+.roadmap-hero { min-height: 105px; padding: 16px 19px; display: flex; align-items: center; justify-content: space-between; gap: 14px; background: linear-gradient(100deg, var(--surface), var(--accent-soft)); }
+.roadmap-hero h2 { margin: 5px 0; color: var(--text-strong); font-size: 16px; font-weight: 640; letter-spacing: -.35px; }
+.roadmap-hero > div:first-child > p { color: var(--muted); font-size: 9px; }
+.roadmap-progress { display: flex; align-items: center; gap: 10px; }
+.roadmap-ring { position: relative; width: 57px; height: 57px; }
+.roadmap-ring svg { width: 100%; height: 100%; transform: rotate(-90deg); }
+.roadmap-ring .ring-track, .roadmap-ring .ring-fill { stroke-width: 6; }
+.roadmap-ring > span { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; color: var(--text-strong); font-size: 13px; font-weight: 650; }
+.roadmap-ring small { font-size: 8px; }
+.roadmap-progress > div:last-child { display: grid; gap: 4px; }
+.roadmap-progress > div:last-child b { color: var(--text-strong); font-size: 10px; }
+.roadmap-progress > div:last-child > span { color: var(--muted); font-size: 8px; }
+.roadmap-list { display: grid; gap: 9px; }
+.roadmap-step { min-height: 88px; box-sizing: border-box; padding: 13px; display: grid; grid-template-columns: 25px 40px minmax(0, 1fr) auto; align-items: center; gap: 11px; transition: border-color .18s, background .18s; }
+.roadmap-step.step-done { border-color: #d4ecdf; background: color-mix(in srgb, var(--surface) 91%, #e8f6ee); }
+.step-check { width: 21px; height: 21px; display: grid; place-items: center; border: 1.5px solid var(--border-strong); border-radius: 7px; color: white; background: var(--surface); cursor: pointer; transition: background .17s, border-color .17s; }
+.step-check.checked { border-color: #44a679; background: #44a679; }
+.step-number { color: var(--muted); font-size: 7px; letter-spacing: .7px; font-weight: 650; white-space: nowrap; }
+.roadmap-step-body { min-width: 0; }
+.roadmap-step-title { display: flex; align-items: center; flex-wrap: wrap; gap: 9px; }
+.roadmap-step-title h3 { margin: 0; color: var(--text-strong); font-size: 10px; font-weight: 630; }
+.step-time { display: inline-flex; align-items: center; gap: 4px; color: var(--muted); font-size: 8px; }
+.step-time span { width: 5px; height: 5px; border-radius: 50%; background: #c2b9de; }
+.roadmap-step-body > p { margin-top: 5px; color: var(--muted); font-size: 8.5px; line-height: 1.6; }
+.step-meta { margin-top: 7px; display: flex; flex-wrap: wrap; gap: 11px; }
+.step-meta > span { display: inline-flex; align-items: center; gap: 4px; color: var(--muted); font-size: 7px; }
+.step-meta > span:first-child svg { color: #7864d0; }
+.step-meta > span:last-child svg { color: #d19157; }
+.step-open-link { display: inline-flex; align-items: center; gap: 4px; color: var(--accent-strong); font-size: 8px; text-decoration: none; white-space: nowrap; }
+.step-done .roadmap-step-body > p { text-decoration: line-through; text-decoration-color: var(--muted); }
+.roadmap-bottom-link { display: flex; justify-content: center; align-items: center; gap: 7px; padding: 9px; color: var(--accent-strong); font-size: 9px; text-decoration: none; }
+.roadmap-bottom-link > svg:last-child { margin-left: 1px; }

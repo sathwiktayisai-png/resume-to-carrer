@@ -1,0 +1,27 @@
+/* AI activity */
+.agent-welcome { min-height: 90px; box-sizing: border-box; padding: 15px; display: flex; align-items: center; gap: 12px; background: linear-gradient(100deg, var(--surface), var(--accent-soft)); }
+.agent-welcome-icon { width: 37px; height: 37px; flex-shrink: 0; display: grid; place-items: center; color: #7057ed; background: var(--surface); border-radius: 11px; }
+.agent-welcome > div:nth-child(2) { flex: 1; }
+.agent-welcome h2 { margin: 5px 0; color: var(--text-strong); font-size: 15px; font-weight: 640; }
+.agent-welcome p { color: var(--muted); font-size: 9px; }
+.agent-active-status { display: flex; align-items: center; gap: 6px; color: #30916d; font-size: 7px; font-weight: 660; letter-spacing: .7px; white-space: nowrap; }
+.agent-active-status i, .agent-status i { width: 6px; height: 6px; border-radius: 50%; background: #4eae81; box-shadow: 0 0 0 3px #50ae831c; }
+.agent-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.agent-card { min-height: 123px; padding: 12px; }
+.agent-card-icon { width: 30px; height: 30px; display: grid; place-items: center; border-radius: 9px; }
+.agent-blue { color: #5584d5; background: #edf4ff; }
+.agent-violet { color: #765cdd; background: #f0edff; }
+.agent-green { color: #32966d; background: #ebf7ef; }
+.agent-status { float: right; display: flex; align-items: center; gap: 5px; margin-top: 4px; color: var(--muted); font-size: 6px; letter-spacing: .45px; }
+.agent-status i { width: 5px; height: 5px; }
+.agent-card h3 { margin: 10px 0 5px; color: var(--text-strong); font-size: 10px; font-weight: 630; }
+.agent-card > p { min-height: 30px; color: var(--muted); font-size: 8px; line-height: 1.65; }
+.agent-last-run { margin-top: 9px; padding-top: 8px; display: flex; align-items: center; justify-content: space-between; border-top: 1px solid var(--border); color: var(--muted); font-size: 7px; }
+.agent-last-run svg { color: var(--muted); }
+.activity-history { padding: 15px; }
+.activity-history .panel-header { align-items: center; flex-wrap: wrap; }
+.activity-tabs { max-width: 100%; overflow-x: auto; }
+.full-activity-list { margin-top: 7px; }
+.full-activity-list .activity-row { min-height: 50px; padding: 9px 2px; }
+.full-activity-list .activity-row p { font-size: 9px; }
+.full-activity-list .activity-row small { font-size: 8px; }
